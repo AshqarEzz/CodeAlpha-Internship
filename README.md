@@ -69,8 +69,8 @@ A research report of about 1,980 words (body text, excluding references) with 17
 
 **System:** Bluetooth-controlled and autonomous obstacle-avoiding robotic car  
 **Files:**
-- [Task3_Flowchart_Design.png](Task3_Automation_System_Design/Task3_Flowchart_Design.png) (design file)
-- [Task3_Automation_System_Design_Report.pdf](Task3_Automation_System_Design/Task3_Automation_System_Design_Report.pdf) (2-page explanation report)
+- [Task3_Flowchart_Design.png](https://github.com/AshqarEzz/CodeAlpha-Internship/blob/main/Task3_Flowchart_Design.png) (design file)
+- [Task3_Automation_System_Design_Report.pdf](https://github.com/AshqarEzz/CodeAlpha-Internship/blob/main/Task3_Automation_System_Design_Report.pdf) (2-page explanation report)
 - 🔗 [Full-size view on Miro](https://miro.com/welcomeonboard/SHJaa2d2UnNWS01FamlMODNqRzUwMUhWZkhHSnA2VjVnRG95bGpBa0NoTlJpVEV6L2NobExteW1aRFFOZmM4Z01oRlJEZlBkVEM1bSsyNWZWU243N3owY2RtQ2JqWHVqVzQrRERrc1pBd0h4RlBQeFlEVVdSck1IT0dDem9nVkJnbHpza3F6REdEcmNpNEFOMmJXWXBBPT0hdjE=?share_link_id=675304785681)
 
 ![Flowchart of the Bluetooth and autonomous robotic car](Task3_Automation_System_Design/Task3_Flowchart_Design.png)
@@ -99,7 +99,7 @@ Both modes end at **Avoid obstacles**, so obstacle avoidance is the common safet
 ## 🌐 Task 4: Mini Project (IoT in Robotics and Automation)
 
 **Topic:** Monitored Robotic Cell  
-**File:** [Task4_IoT_Robotics_Automation_Mini_Project.pdf](Task4_IoT_Mini_Project/Task4_IoT_Robotics_Automation_Mini_Project.pdf)
+**File:** [Task4_IoT_Robotics_Automation_Mini_Project.pdf](https://github.com/AshqarEzz/CodeAlpha-Internship/blob/main/Task4_IoT_Robotics_Automation_Mini_Project.pdf)
 
 A mini project proposal with 5 pages of body text, plus cover, contents and 12 references.
 
