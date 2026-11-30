@@ -113,5 +113,5 @@ A mini project proposal with 5 pages of body text, plus cover, contents and 12 r
 
 ## 📞 Contact
 
-- **CodeAlpha:** [www.codealpha.tech](https://www.codealpha.tech)
-- **Email:** services@codealpha.tech
+- **Izzeldin Alashqar**
+- **Email:** alashqarezz@gmail.com
