@@ -73,7 +73,6 @@ A research report of about 1,980 words (body text, excluding references) with 17
 - [Task3_Automation_System_Design_Report.pdf](https://github.com/AshqarEzz/CodeAlpha-Internship/blob/main/Task3_Automation_System_Design_Report.pdf) (2-page explanation report)
 - 🔗 [Full-size view on Miro](https://miro.com/welcomeonboard/SHJaa2d2UnNWS01FamlMODNqRzUwMUhWZkhHSnA2VjVnRG95bGpBa0NoTlJpVEV6L2NobExteW1aRFFOZmM4Z01oRlJEZlBkVEM1bSsyNWZWU243N3owY2RtQ2JqWHVqVzQrRERrc1pBd0h4RlBQeFlEVVdSck1IT0dDem9nVkJnbHpza3F6REdEcmNpNEFOMmJXWXBBPT0hdjE=?share_link_id=675304785681)
 
-![Flowchart of the Bluetooth and autonomous robotic car](Task3_Automation_System_Design/Task3_Flowchart_Design.png)
 
 ### How it works
 
