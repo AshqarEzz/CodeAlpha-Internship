@@ -52,7 +52,7 @@ CodeAlpha_Robotics_Automation_Tasks/
 ## 📘 Task 1: Research Report on Robotics Applications
 
 **Topic:** Robotics in Autonomous Vehicles and Drones  
-**File:** [Task1_Robotics_Research_Report_Professional.pdf]([Task1_Research_Report/Task1_Robotics_Research_Report_Professional.pdf](https://github.com/AshqarEzz/CodeAlpha-Internship/blob/main/Task1_Robotics_Research_Report_Professional.pdf))
+**File:** [Task1_Robotics_Research_Report_Professional.pdf]((https://github.com/AshqarEzz/CodeAlpha-Internship/blob/main/Task1_Robotics_Research_Report_Professional.pdf))
 
 A research report of about 1,980 words (body text, excluding references) with 17 numbered references in IEEE style.
 
